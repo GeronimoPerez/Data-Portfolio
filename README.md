@@ -1,39 +1,32 @@
-# Data Engineer Portfolio - Geronimo Perez
+# Data Portfolio - Geronimo Perez
 
-Hello! I'm Geronimo Perez, a passionate Data Engineer. This portfolio showcases some of my key projects, highlighting my technical skills and problem-solving abilities.
+I'm building my skills in data analysis and data engineering through hands-on projects: cleaning real datasets with Python, designing relational databases, and writing SQL to turn raw data into analysis-ready tables.
 
 ## Projects
 
-1. **Movie Recommendation System   (https://github.com/ElProleOP/movies_rec)**  
-   - **Description**: Ongoing project that involves end-to-end implementation of a movie recommendation system, including data cleaning, storage, and machine learning.  
-   - **Technologies**: Python, Pandas, PostgreSQL, Machine Learning.  
-   - **Status**: Work in progress, with regular updates.  
+### 1. Bike Rental Data Management — [bike_rental](https://github.com/ElProleOP/bike_rental)
+Relational database in PostgreSQL that combines a year of Citi Bike trips (about 250,000 rides) with daily weather data, plus SQL views ready for analysis (daily and monthly trips by user type, weather impact, trips longer than 24 hours).
+- **Tools:** Python, pandas, SQLAlchemy, PostgreSQL, SQL
+- **Status:** Finished (Codecademy Data Engineer course project)
 
-2. **Bike Rental Data Management  (https://github.com/ElProleOP/bike_rental)**
-   - **Description**: Project to create a relational database with analytics-ready views connecting Citi Bike and weather datasets.
-  
-   - **Technologies**: Python, Pandas, PostgreSQL
-   - **Status**: Finished
+### 2. Wine Reviews Data Pipeline — [Wine-Reviews](https://github.com/ElProleOP/Wine-Reviews)
+Automated pipeline that cleans a CSV of wine reviews, validates the result (null, column, type and schema checks against the previous run), stores it in SQLite and logs every run with a version number.
+- **Tools:** Python, pandas, SQLite, Bash
+- **Status:** Finished
 
-3. **Wine Reviews Data Pipeline  (https://github.com/ElProleOP/Wine-Reviews)**  
-   - **Description**: Designed and implemented a data pipeline for processing wine reviews from a CSV file. The pipeline includes data extraction, cleaning, and storage in an SQLite3 database.  
-   - **Technologies**: Python, SQLite3, Bash.  
-   - **Highlights**:  
-     - Automated the pipeline with a Python script, including change logging.  
-     - Developed a Bash script for seamless initiation of the process. 
+### 3. Movie Recommendation System — [movies_rec](https://github.com/ElProleOP/movies_rec)
+Cleaning and modeling of a TMDb movie dataset into a normalized PostgreSQL schema (movies, genres and a join table), as the data base for a future recommendation model.
+- **Tools:** Python, pandas, SQLAlchemy, PostgreSQL
+- **Status:** Paused — data cleaning and database design done; analysis and model not started yet
 
-## Technical Skills
+## Skills
 
-- **Programming**: Python, SQL, JavaScript.  
-- **Frameworks and Tools**: Pandas, NumPy, SQLAlchemy, Django, Node.js.  
-- **Databases**: PostgreSQL, MongoDB.  
-- **Data Engineering**: ETL processes, APIs, data pipelines.  
-- **Version Control**: Git, GitHub.  
-
-## About Me
-
-I am currently developing my skills in data engineering through hands-on projects. My goal is to build efficient data pipelines and solve real-world problems using structured data solutions.  
+- **Languages:** Python, SQL
+- **Libraries:** pandas, NumPy, SQLAlchemy
+- **Databases:** PostgreSQL, SQLite
+- **Data work:** data cleaning, relational modeling (ERDs), ETL pipelines, data validation
+- **Tools:** Git, GitHub, Bash, Jupyter, Excel
 
 ## Contact
 
-Feel free to connect with me on www.linkedin.com/in/geronimoperezd or explore my work here on GitHub! 😊  
+[LinkedIn](https://www.linkedin.com/in/geronimoperezd)
