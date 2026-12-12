@@ -29,4 +29,4 @@ Cleaning and modeling of a TMDb movie dataset into a normalized PostgreSQL schem
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/geronimoperezd)
+[LinkedIn](https://www.linkedin.com/in/geronimopdelia)
